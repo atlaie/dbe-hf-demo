@@ -1,0 +1,9 @@
+# Hub tools. every-eval-ever is installed alone (--no-deps) from hub-eee.lock:
+# its validator needs only these; its full set (pandas, duckdb, matplotlib, ...) is over 50 MB.
+huggingface_hub==1.33.0
+pydantic==2.14.4
+rich==14.3.4
+jsonschema==4.26.0
+pyyaml==6.0.4
+requests==2.34.2
+rfc8785==0.1.4

@@ -1,0 +1,4 @@
+# every-eval-ever alone; install with --no-deps --require-hashes (see requirements.in)
+every-eval-ever==0.3.0 \
+    --hash=sha256:149983f401e1bee2cfae29abe1bdd89e56e3f17cf74c4c0f1ded64a6dede79a9 \
+    --hash=sha256:564b8bc624c1f822f749a769dc69dc058a736e83d920cbeb147c3a30d3152317

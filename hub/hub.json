@@ -1,0 +1,43 @@
+{
+  "comment": "namespace: the Hub account or org each repo is under ('@token-account' would mean the token's account, for work before publication); hub.py build renders every card, record and link from it. code_repo_url: the public code repo's URL; tools/readme.py renders README.md from both.",
+  "namespace": {
+    "benchmark": "atlaie",
+    "model": "atlaie"
+  },
+  "repos": {
+    "benchmark": {
+      "name": "dbe-bio-standin",
+      "type": "dataset",
+      "namespace": "benchmark"
+    },
+    "results": {
+      "name": "dbe-bio-standin-results",
+      "type": "dataset",
+      "namespace": "benchmark"
+    },
+    "model": {
+      "name": "dbe-tinyllama-adapter",
+      "type": "model",
+      "namespace": "model"
+    }
+  },
+  "code_repo_url": "https://github.com/atlaie/dbe-hf-demo",
+  "entries": [
+    "tinyllama-dbe-adapter",
+    "tinyllama-base",
+    "qwen2.5-0.5b-instruct",
+    "qwen3-0.6b"
+  ],
+  "rehearsals": [
+    "rehearsal-20261214"
+  ],
+  "adapter_entry": "tinyllama-dbe-adapter",
+  "registry_live": false,
+  "registry_record_url": "https://openclaims.global/#/record/{sha256}",
+  "rekor_search_url": "https://search.sigstore.dev/?logIndex={log_index}",
+  "enclave_release": "OpenMined/syft-enclave-tinfoil@v0.1.28",
+  "eee": {
+    "collection": "dbe-bio-standin",
+    "retrieved_timestamp": "1797272914"
+  }
+}

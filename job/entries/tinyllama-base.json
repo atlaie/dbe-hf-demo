@@ -1,0 +1,29 @@
+{
+  "schema": "hf-dbe-demo/job-config/v1",
+  "entry": "tinyllama-base",
+  "benchmark": {
+    "dataset": "dbe_questions",
+    "owner": "benchmark_owner@openmined.org",
+    "file": "questions_private.jsonl",
+    "sha256": "f794fd7e9c7ce186f1938afacb479aaa1f0fec60a5f43bb0ecd723c073c16821"
+  },
+  "model": {
+    "repo": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "revision": "fe8a4ea1ffedaf415f4da2f062534de366a451e6",
+    "dirhash": "d1e29a1ad2ef057d7d4ebfe3c435a43e015d8b202c8ace1719a5b1eb5b17eb15",
+    "dtype": "float32"
+  },
+  "adapter": null,
+  "scoring": {
+    "threads": 2,
+    "time_budget_s": 540
+  },
+  "hub": {
+    "cache_dir": null,
+    "offline": false
+  },
+  "install": {
+    "lockfile": "requirements-linux-x86_64-cpu.lock",
+    "wheelhouse": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "hf-dbe-demo/job-config/v1",
+  "entry": "qwen2.5-0.5b-instruct",
+  "benchmark": {
+    "dataset": "dbe_questions",
+    "owner": "benchmark_owner@openmined.org",
+    "file": "questions_private.jsonl",
+    "sha256": "f794fd7e9c7ce186f1938afacb479aaa1f0fec60a5f43bb0ecd723c073c16821"
+  },
+  "model": {
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "dirhash": "0f17778437167516458ab0bbf2047f6a44a389119712ea84d5fd0915d77d5f47",
+    "dtype": "float32"
+  },
+  "adapter": null,
+  "scoring": {
+    "threads": 2,
+    "time_budget_s": 540
+  },
+  "hub": {
+    "cache_dir": null,
+    "offline": false
+  },
+  "install": {
+    "lockfile": "requirements-linux-x86_64-cpu.lock",
+    "wheelhouse": null
+  }
+}

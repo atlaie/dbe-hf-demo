@@ -1,0 +1,11 @@
+# The scoring job's packages, resolved with hashes into
+#   requirements-macos-arm64.lock      (local mock runs, from vendor/wheelhouse)
+#   requirements-linux-x86_64-cpu.lock (the enclave: 2 CPUs, no GPU)
+# The pins follow PySyft 2374773's double-blind-eval notebook (transformers stays on 4.x),
+# with torch 2.14.1, the version an earlier OpenMined enclave job ran.
+torch==2.14.1
+transformers==4.57.6
+peft==0.21.0
+accelerate==1.12.0
+safetensors==0.8.0
+rfc8785==0.1.4

@@ -1,0 +1,5 @@
+# Made by verify_all.py and the tests
+verify-all/
+.venv*/
+__pycache__/
+.pytest_cache/

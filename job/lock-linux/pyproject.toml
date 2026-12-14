@@ -1,0 +1,22 @@
+# Input for the Linux lockfile only. torch comes from PyTorch's CPU index
+# (the CPU-only wheel; PyPI's Linux torch pulls in the whole CUDA stack); everything else from PyPI.
+[project]
+name = "hf-dbe-job-linux-lock"
+version = "0"
+requires-python = "==3.12.*"
+dependencies = [
+    "torch==2.14.1+cpu",
+    "transformers==4.57.6",
+    "peft==0.21.0",
+    "accelerate==1.12.0",
+    "safetensors==0.8.0",
+    "rfc8785==0.1.4",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

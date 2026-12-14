@@ -1,0 +1,6 @@
+{
+  "comment": "What no exported or published file may contain: local paths, Tinfoil container hostnames, the private set's canary, and emails outside the allowed domains (the demo's test accounts are @openmined.org; example.* are reserved for examples). This file is the one place the patterns are written; the scrub skips pattern matches in a file only when its bytes are exactly this file's.",
+  "forbidden": ["/Users/", "/home/", "/tmp/", "/private/tmp", "/private/var", "/var/folders",
+                "containers.tinfoil.dev", "HFDBE-CANARY"],
+  "email_domains_allowed": ["openmined.org", "example.org", "example.com", "example.net"]
+}

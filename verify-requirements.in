@@ -1,0 +1,5 @@
+# The verifier's packages. Resolved with hashes into verify-requirements.lock.
+tinfoil==0.16.0
+cryptography
+pyyaml
+pytest
