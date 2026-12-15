@@ -44,11 +44,9 @@ leaderboard and out of the Every Eval Ever records.
 
 Notes:
 
-1. The first rehearsal's receipt can never pass tinfoil's 7-day freshness check. The code freshness
-   witness in its key binding was logged on 6 October, 65 days before the job ran, and tinfoil's limit
-   is 7 days. Tinfoil had witnessed only the repository's Latest release (then v0.1.29), not v0.1.28.
-   Every later deploy whose receipt counts first checked that v0.1.28 was the Latest release and had a
-   recent witness. This receipt was not logged on Rekor: logging it would not make it pass that check.
+1. The first rehearsal's receipt was never logged on Rekor, because it can never pass tinfoil's 7-day
+   freshness check: the code freshness witness in its key binding was logged on 6 October, 65 days
+   before the job ran, and tinfoil's limit is 7 days.
 2. A deploy with no owners and no job, made so that Tinfoil would log a new code witness for v0.1.28
    (logged 11 Dec 13:08:37). Every receipt after it carries that witness.
 3. Deploys 1 and 3 ran a first version of the job code, and deploys 4 to 10 a second. The published
