@@ -17,4 +17,7 @@ def test_limits_md_is_the_same_list_under_a_title():
 def test_the_list_points_to_the_job_code_and_the_run_log():
     text = limits.items()
     assert "read the job's code in\n  `job-as-approved/`" in text and "`RUN-LOG.md` lists every\n  deploy" in text
-    assert "tinfoil 0.16.0 as pinned" in text
+    # Tinfoil's reply of 15 Dec: with the pinned verifier a receipt checks offline, indefinitely.
+    flat = " ".join(text.split())
+    assert "**Checkable with the pinned verifier.**" in flat and "Tinfoil's roots as shipped in tinfoil 0.16.0" in flat
+    assert "With that pinned verifier, a receipt can be checked offline, indefinitely." in flat

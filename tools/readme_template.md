@@ -187,13 +187,10 @@ demo does not redistribute it.
   `snp_measurement` must be the verified code measurement. That file carries the measured kernel
   command line, and the config whose hash that command line names. The script downloads that file
   from the release on GitHub, and the hash check decides whether it is the release's.
-- A receipt stays checkable only while Tinfoil's verifier keeps trusting the source of its platform
-  endorsements. Receipts whose endorsements came from Tinfoil's previous repository, including
-  OpenMined's of 7 October 2026, already fail today's verifier.
 - Give the Rekor entry. Without it, 2a is judged at the current time and step 8 is skipped, and the
   verdict says so. A receipt more than a few days old is then NOT VERIFIED (exit 2), and so is a forgery.
-- What you trust when you run this: AMD's root keys and Sigstore's trusted root as tinfoil 0.16.0
-  ships them, Rekor's keys as pinned in `tools/rekor/rekor-keys.json`, and the code in this repo. The
+- What you trust when you run this: AMD's root keys, Sigstore's trusted root and Tinfoil's roots as
+  tinfoil 0.16.0 ships them, Rekor's keys as pinned in `tools/rekor/rekor-keys.json`, and the code in this repo. The
   Hugging Face Hub and GitHub only serve files: the receipts, the release file and the adapter's files
   are checked against hashes, and the numbers, hashes, revisions and links on the cards are checked
   against the receipts.

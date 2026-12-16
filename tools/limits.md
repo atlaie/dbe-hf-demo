@@ -8,6 +8,6 @@
   OpenMined held both approvals and ran the enclave, so that count rests on OpenMined's word. With
   independent owners, each would see every job, because the enclave runs none without both owners'
   approval.
-- **Checkable while its trust roots hold.** Checking a receipt trusts AMD's keys, Sigstore, Rekor and
-  tinfoil 0.16.0 as pinned. A receipt stays checkable only while Tinfoil's verifier keeps trusting the
-  source of its platform endorsements.
+- **Checkable with the pinned verifier.** Checking a receipt trusts AMD's keys, Sigstore, Rekor and
+  Tinfoil's roots as shipped in tinfoil 0.16.0, which `verify.py` pins by version and hash. With that
+  pinned verifier, a receipt can be checked offline, indefinitely.
